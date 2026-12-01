@@ -1,1 +1,2 @@
 Hello Git
+Today I learned Git and commit
